@@ -35,6 +35,7 @@ Best Validation Accuracy: ~98.38%.
 Test Accuracy: ~99.64%.
 
 📖 Usage
-Data Preparation: The SMSCollectionDataset class handles tokenization using the BERT tokenizer and prepares input IDs and attention masks.
+Data Preparation: The SMSCollectionDataset class handles tokenization using the BERT tokenizer and prepares input IDs and attention masks.<img width="540" height="645" alt="Screenshot 2026-01-09 at 9 51 48 AM" src="https://github.com/user-attachments/assets/9b5f7993-c60d-4719-ade4-1c74bb047044" />
+
 
 Training: Run the training loop; the script automatically saves the best_model_state.bin based on validation performance.
