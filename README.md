@@ -20,7 +20,7 @@ Dropout: A dropout layer (p=0.3) is added for regularization.
 Output Layer: A linear layer mapping the BERT hidden states to 2 output classes.
 Optimizer: AdamW with a learning rate of 2e-5.
 
-⚙️ Requirements
+Requirements
 torch, transformers, pandas, numpy, scikit-learn, matplotlib, seaborn
 
 
